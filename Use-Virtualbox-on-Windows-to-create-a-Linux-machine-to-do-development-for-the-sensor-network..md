@@ -18,6 +18,7 @@ This page describes the setup of a Linux virtual machine to be able to developme
 Create a new machine
 
     Launch Virtualbox
+
     Click New machine
       Name: Ubuntu1404LTS
       Type: 64-bit
