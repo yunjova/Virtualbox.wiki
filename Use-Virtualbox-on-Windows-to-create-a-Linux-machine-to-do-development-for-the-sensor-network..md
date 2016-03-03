@@ -11,3 +11,20 @@ This page describes the setup of a Linux virtual machine to be able to developme
 #Steps to do the setup
 
 ##Install Virtualbox
+    Launch the Virtualbox installer.
+    Install USB stuff.
+
+##Install Ubuntu Server
+Create a new machine
+
+    Launch Virtualbox
+    Click New machine
+    Name: Ubuntu1404LTS
+    Type: 64-bit
+    RAM: 768 MB (== the default, which I kept. It seems 348 MB would also have been OK)
+    Add new virtual disk (default is 8 GB)
+    Type: VDI
+    Allcation type: Change to Fixed (longer to create, faster to use)
+    Changed size to: 16 GB (from 8GB default)
+      Comes in: C:\Users\USER\VirtualBox VMs\Ubuntu1404LTS\Ubuntu1404LTS.vdi.
+
